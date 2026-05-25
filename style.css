@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+    color: #1c1c1c;
+    /* Soft black is easier on the eyes than pure #000000 */
+    background-color: #ffffff;
+    overflow-x: hidden;
+    /* Prevents unwanted horizontal scrolling */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+
+}
+
+.logo img {
+    width: 350px;
+    margin-left: 400px;
+
+}
+
+.top-navbar-icons img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+
+}
+
+/* Main Navbar */
+
+.menu-navbar {
+    padding: 10px 0;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 20px;
+}
+
+
+.menu-items a {
+    text-decoration: none;
+    color: #1c1c1c;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+#active-menu-item {
+    color: #EC0101;
+}
+
+/* Hero Section */
+.banner img {
+    margin: 10px 0px;
+}
+
+/* Products Container */
+.products-container h1 {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    letter-spacing: 3px;
+    font-size: 24px;
+
+}
+
+.sale-menu {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.sale-menu li {
+    list-style: none;
+    margin: 20px;
+}
+
+.sale-menu a {
+    text-decoration: none;
+}
+
+.sale-menu a:hover {
+    text-decoration: underline;
+    color: #EC0101;
+    font-size: large;
+}
+
+.sale-menu #active-sale-item {
+    color: #EC0101;
+    text-decoration: underline;
+
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin: 10px 0;
+
+}
+
+.product-card h2 {
+    font-size: 18px;
+    font-weight: 300;
+    margin: 12px 0;
+
+}
+
+.product-card p {
+    font-size: 14px;
+    font-weight: 200;
+    margin: 12px 0;
+}
+
+.product-card {
+    width: 23vw;
+    gap: 20px;
+    cursor: pointer;
+
+}
+
+.product-card img {
+    width: 300px;
+    height: 300px;
+}
+
+.footer-section {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding: 30px;
+
+}
+
+.footer-section li {
+    list-style: none;
+
+
+}
+
+.footer-section li>a {
+    text-decoration: none;
+    color: #1c1c1c;
+}
+
+.footer-section img {
+    width: 20px;
+    height: 20px;
+}
+
+.footer-section .list-heading {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0 0 20px;
+
+}
+
+.newsletter-signup input {
+    padding: 12px 26px;
+    margin: 38px 0 0;
+}
+
+.contact-info #Customer-service-info {
+    justify-content: center;
+}
+
+.bottom-footer {
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    text-align: center;
+
+}
+
+.bottom-footer img {
+    width: 30px;
+}
+
+.bottom-footer p {
+    font-size: 14px;
+    color: #1c1c1c;
+}
